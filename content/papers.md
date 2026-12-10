@@ -1,11 +1,11 @@
 ## Working Papers
 
 ### 3. [Who is better off when tastes and prices differ?](https://antoine-germain.github.io/assets/Germain_beyondGDP.pdf)
-November 2026
+December 2026
 <details class="abstract">
   <summary> Abstract </summary>
 
-Deflating nominal income for price differences might not be welfare-consistent when consumers also differ in tastes. I prove that three standard axioms are incompatible when there is both price and taste dispersion: collective welfare (i) is maximized at Laissez-faire when consumers have identical budgets, (ii) treats same-preference consumers anonymously, (iii) is invariant to indifferent consumers' budgets. Weakening the last axiom leads individual welfare to be measured by a money-metric utility against a common endogenous price: the income-weighted harmonic mean of prices. Unlike conventional purchasing power parities, this measure compares two countries independently of third countries’ tastes, at given prices and incomes. I show empirically that this amplifies real consumption inequalities across countries. 
+ I build a theory of living standards when consumers differ in tastes, income, and prices. The cornerstone is that consumption differences due to tastes are not welfare inequalities: Laissez-faire is optimal when consumers have identical budgets. Adding anonymity among same-preference consumers and separability across indifferent ones yields a new impossibility. Relaxing separability, individual welfare must be the expenditure function at the income-weighted harmonic mean of prices. Unlike with conventional PPPs, living standards between two countries are invariant to third countries' tastes. Empirically, poor countries are poorer: the gap between the richest and poorest quartiles widens by 3 to 6 percent.
 </details>
 
 ### 2. Top x%, income inequality, and social welfare 
